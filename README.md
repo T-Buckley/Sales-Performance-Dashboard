@@ -7,6 +7,9 @@ The goal is to track revenue, gross profit percentage, and customer trends acros
 
 All customer names are anonymized using synthetic account IDs (ACCT 00001, ACCT 00002, etc) and no identifying fields are included in this repository.
 
+![Sales performance dashboard](Sales%20Dashboard.png)
+
+
 ## Tools used
 
 - **Excel** for manual data entry, cleaning, and preparation  
@@ -35,3 +38,5 @@ All customer names are anonymized using synthetic account IDs (ACCT 00001, ACCT 
 1. Download `Sales Performance Dashboard 2023-2025.twbx`  
 2. Open it with **Tableau Desktop Public Edition** (free) or Tableau Public  
 3. Use the metric selector and filters to explore sales, growth, and risk by customer and year
+
+
